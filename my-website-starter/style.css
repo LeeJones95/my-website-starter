@@ -1,0 +1,17 @@
+/* Basic reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: system-ui, -apple-system, Arial, sans-serif; line-height: 1.6; color: #1f2937; background: #f5faff; }
+
+.hero { background: #4A90E2; color: white; text-align: center; padding: 60px 20px; }
+.hero h1 { font-size: 2.2rem; margin-bottom: 8px; }
+.hero p { opacity: 0.95; margin-bottom: 16px; }
+.btn { display: inline-block; background: white; color: #4A90E2; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+
+main { max-width: 900px; margin: 0 auto; padding: 24px; }
+h2 { color: #4A90E2; margin: 24px 0 12px; }
+p { margin-bottom: 12px; }
+
+.cards { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 10px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.05); }
+
+footer { text-align: center; padding: 24px; background: #eaf2ff; margin-top: 24px; }
